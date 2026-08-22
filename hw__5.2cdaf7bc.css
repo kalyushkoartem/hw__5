@@ -1,4 +1,21 @@
-h1 {
-  color: red;
+.box {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+p {
+  text-align: center;
+  font-size: 55px;
+}
+
+button {
+  color: #fff;
+  background-color: #000;
+  border: 10px solid #c9b419;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  padding: 15px 25px;
 }
 /*# sourceMappingURL=hw__5.2cdaf7bc.css.map */
